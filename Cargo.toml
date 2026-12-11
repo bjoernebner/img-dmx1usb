@@ -1,0 +1,15 @@
+[package]
+name = "img-dmx1usb"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Driver for the IMG Stageline DMX-1USB interface (510 DMX channels over USB)"
+license = "MIT"
+repository = "https://github.com/bjoernebner/img-dmx1usb"
+readme = "README.md"
+keywords = ["dmx", "lighting", "usb", "img-stageline", "monacor"]
+categories = ["hardware-support"]
+
+[dependencies]
+nusb = "0.2"
+thiserror = "2"
